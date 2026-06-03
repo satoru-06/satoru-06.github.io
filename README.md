@@ -1,2 +1,2 @@
 # satoru-06.github.io
-fun
+this is for the job applying
